@@ -1,0 +1,45 @@
+{
+  "name": "keybind-manager",
+  "displayName": "Keybind Manager",
+  "description": "Kısayolu olmayan VS Code komutlarını tespit edip otomatik veya manuel olarak kısayol atamanızı sağlar.",
+  "version": "0.0.2",
+"publisher": "yusuf",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Keymaps"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+"contributes": {
+    "commands": [
+      {
+        "command": "keybind-manager.open",
+        "title": "Keybind Manager: Kısayolları Yönet"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.19.5",
+    "@types/vscode": "^1.150.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0",
+    "eslint": "^10.5.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.61.1"
+  },
+  "overrides": {
+    "diff": "^8.0.4",
+    "serialize-javascript": "^7.0.6"
+  }
+}
